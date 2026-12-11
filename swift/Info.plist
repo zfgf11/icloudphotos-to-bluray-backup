@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>dev.zfgf.icloud-bd-photokit</string>
+    <key>CFBundleName</key>
+    <string>icloud-bd-photokit</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.1.0</string>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>icloud-bd-backup reads your Photos library (read-only) to export original photos and videos directly to your external Blu-ray backup staging drive.</string>
+</dict>
+</plist>
